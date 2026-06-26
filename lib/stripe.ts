@@ -9,3 +9,9 @@ export const STRIPE_PRICES = {
   pro: process.env.STRIPE_PRO_PRICE_ID!,
   business: process.env.STRIPE_BUSINESS_PRICE_ID!,
 }
+
+export const STRIPE_REF_PRICES = {
+  starter: process.env.STRIPE_STARTER_REF_PRICE_ID!,
+  pro: process.env.STRIPE_PRO_REF_PRICE_ID!,
+  business: process.env.STRIPE_BUSINESS_REF_PRICE_ID!,
+}
